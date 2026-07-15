@@ -1,0 +1,9 @@
+Files ko handle kais karte h : multer
+Cloud Connectivity : Imagekit
+Frontend & Backend Connectivity : cors (cross origin resource sharing)
+
+Authentication : bcryptjs (password hashing) + jsonwebtoken (login token)
+Authorization : role middleware (admin / user)
+.env mein JWT_SECRET_KEY add karna zaroori hai, warna login/token fail hoga
+Sirf "admin" role wala /app/song pe song upload kar sakta hai (verifyToken + AuthorizeRole)
+/app/songs abhi bhi public hai, kyunki FacialExpression component bina login songs fetch karta hai
